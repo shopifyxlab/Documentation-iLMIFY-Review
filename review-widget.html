@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Display product reviews, rating breakdown, media, search and customer questions."><title>Review Widget | iLMIFY Reviews Help Center</title><link rel="icon" href="assets/favicon.ico"><link rel="preload" href="assets/fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="assets/fonts/Lato-Bold.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="assets/styles.css"><script src="assets/theme.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="brand-area"><button class="icon-btn mobile-menu" id="menuButton" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">☰</button><a class="brand" href="index.html"><span class="brand-text">iLMIFY<span class="brand-sub"> Reviews</span><small>Help Center</small></span></a></div><button class="search-trigger" id="searchButton" aria-label="Search documentation"><span class="search-symbol" aria-hidden="true"></span><span>Search documentation...</span><kbd>Ctrl K</kbd></button><div class="header-actions"><button type="button" class="theme-btn theme-switch" id="themeButton" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch between light and dark appearance"><span class="theme-mode" id="themeMode" aria-hidden="true">Light</span><span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span></span></button></div></header>
+<div class="frame"><aside class="sidebar" id="sidebar" aria-label="Documentation navigation"><div class="sidebar-scroll"><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Getting started<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="index.html">Overview</a><a href="quick-start.html">Quick start</a><a href="dashboard.html">Dashboard &amp; navigation</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Reviews<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="manage-reviews.html">Manage reviews</a><a href="collect-reviews.html">Collect reviews &amp; media</a><a href="questions.html">Customer questions &amp; answers</a><a href="tags-export.html">Tags &amp; CSV export</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Import reviews<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="import-reviews.html">Import CSV &amp; spreadsheets</a><a href="migrate-from-apps.html">Migrate from review apps</a><a href="aliexpress.html">Import from AliExpress</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Storefront widgets<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="widgets-overview.html">Widgets overview</a><a href="review-widget.html" class="active" aria-current="page">Review Widget</a><a href="floating-review.html">Floating Review Widget</a><a href="star-rating.html">Star Rating</a><a href="review-snippets.html">Review Snippets</a><a href="popup-reviews.html">Pop-up Reviews</a><a href="recent-reviews.html">Recent Reviews</a><a href="customer-grid.html">Customer Grid</a><a href="bento-reviews.html">Bento Reviews</a><a href="testimonials.html">Testimonial Slider</a><a href="video-carousel.html">Video Carousel</a><a href="new-arrival.html">New Arrival Slider</a><a href="additional-widgets.html">Additional theme blocks</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Email automation<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="email-automation.html">Email automation</a><a href="email-templates.html">Email templates &amp; branding</a><a href="reminders.html">Review reminders</a><a href="past-orders.html">Request reviews from past orders</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Settings<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="branding.html">Branding</a><a href="review-form.html">Review form &amp; submission settings</a><a href="discounts.html">Discounts &amp; review rewards</a><a href="translation.html">Languages &amp; translation</a><a href="social-sharing.html">Social sharing</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Integrations<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="integrations.html">Integration overview</a><a href="klaviyo.html">Klaviyo</a><a href="smile.html">Smile.io</a><a href="shopify-flow.html">Shopify Flow</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Analytics<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="analytics.html">Analytics &amp; reporting</a></div></section><section class="navgroup"><button class="navtitle" aria-expanded="true" type="button">Help<span aria-hidden="true">⌄</span></button><div class="navlinks"><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">Frequently asked questions</a><a href="contact-support.html">Contact support</a><a href="uninstall.html">Uninstall iLMIFY Reviews</a><a href="billing.html">Subscriptions &amp; billing</a><a href="privacy-terms.html">Privacy &amp; terms information</a><a href="updates.html">Updates &amp; changelog</a></div></section></div></aside><button class="sidebar-overlay" id="sidebarOverlay" aria-label="Close navigation"></button><main id="main" class="main" tabindex="-1"><div class="article-wrap"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Documentation</a><span> / </span><span>Storefront widgets</span></nav><article>
+<header class="article-header"><h1>Review Widget</h1><p class="lead">Show product feedback in one place and tailor the review experience to match your storefront.</p></header>
+
+<h2 id="open-review-widget">Open the Review Widget customizer<a href="#open-review-widget" class="anchor" aria-label="Link to Open the Review Widget customizer">#</a></h2>
+<ol>
+<li>Open <b>iLMIFY Reviews</b> from the Apps section in your Shopify admin.</li>
+<li>From the app navigation, select <b>Widgets</b>, then open <b>Review Widget</b>.</li>
+<li>The customizer opens with the settings panel on the left and a live preview on the right. You do not need to start by opening the Shopify theme editor.</li>
+<li>Use <b>Add to theme</b> in the Install panel when you are ready to place the widget on your storefront. Shopify's theme editor will open so you can add or enable the app block on the product template.</li>
+</ol>
+<figure><img src="assets/review-widget.webp" alt="iLMIFY Reviews Review Widget customizer showing the live product review preview"><figcaption>Review Widget customizer with a live preview. Your preview changes as you adjust the available settings.</figcaption></figure>
+
+<h2 id="customizer-preview">Understand the preview controls<a href="#customizer-preview" class="anchor" aria-label="Link to Understand the preview controls">#</a></h2>
+<ul>
+<li><b>Sample data:</b> Choose a sample-data state to preview how the widget looks with reviews. Turn sample data off when you want to inspect your store's actual content, where available.</li>
+<li><b>Desktop / mobile preview:</b> Switch between the monitor and phone controls to check the layout at both screen sizes.</li>
+<li><b>Live preview:</b> Review the result on the right while changing settings in the left panel.</li>
+<li><b>Save:</b> Select Save in the top-right corner to keep your customizations. Save before leaving the page.</li>
+</ul>
+
+<h2 id="color-and-styling">Color and styling<a href="#color-and-styling" class="anchor" aria-label="Link to Color and styling">#</a></h2>
+<p>Use these controls to match the widget to your storefront's brand. Select the color swatch or enter a color value in the field.</p>
+<figure class="article-screenshot"><img src="assets/review-wedger1.png" alt="Review Widget customizer showing accent, star, heading and body color settings alongside the live review preview" loading="lazy"><figcaption>Screenshot 1. Color and styling controls with the live storefront preview.</figcaption></figure>
+<table><thead><tr><th>Setting</th><th>What it changes</th><th>How to use it</th></tr></thead><tbody>
+<tr><td><b>Accent color</b></td><td>Primary highlight color used by interactive or emphasized widget elements.</td><td>Choose a brand color that has enough contrast against the page background.</td></tr>
+<tr><td><b>Filled star color</b></td><td>The color of selected/rated stars.</td><td>Use a clear, recognizable rating color.</td></tr>
+<tr><td><b>Empty star color</b></td><td>The color of stars that are not filled.</td><td>Choose a muted shade so filled stars remain easy to distinguish.</td></tr>
+<tr><td><b>Heading color</b></td><td>Titles and heading text inside the widget.</td><td>Use a color with strong contrast for readability.</td></tr>
+<tr><td><b>Body text color</b></td><td>Review text and supporting copy.</td><td>Use a comfortable, readable text color.</td></tr>
+<tr><td><b>Border color</b></td><td>Outlines around review cards and related elements.</td><td>Use a subtle border for a clean layout, or a stronger shade when more separation is needed.</td></tr>
+<tr><td><b>Card corner radius</b></td><td>Roundness of review-card corners, measured in pixels.</td><td>Increase for softer cards; reduce for a squarer appearance.</td></tr>
+<tr><td><b>Image corner radius</b></td><td>Roundness of customer review images.</td><td>Set this to complement the card shape.</td></tr>
+<tr><td><b>Widget max width</b></td><td>The maximum width of the review widget, measured in pixels.</td><td>Adjust to fit your product-page content area. Check the storefront at desktop and mobile sizes.</td></tr>
+</tbody></table>
+
+<h2 id="text-labels">Text and button labels<a href="#text-labels" class="anchor" aria-label="Link to Text and button labels">#</a></h2>
+<p>Change the wording shown to shoppers. Keep labels short and clear so customers understand what each action does.</p>
+<table><thead><tr><th>Setting</th><th>Where the text appears</th></tr></thead><tbody>
+<tr><td><b>Widget header title</b></td><td>The title at the top of the review widget (for example, “Clients feedback”).</td></tr>
+<tr><td><b>Share feedback button label</b></td><td>The button customers use to submit feedback.</td></tr>
+<tr><td><b>Ask question button label</b></td><td>The button customers use to ask a product question.</td></tr>
+<tr><td><b>Verified badge tooltip</b></td><td>The explanatory tooltip shown with the verified-buyer badge.</td></tr>
+<tr><td><b>Empty state heading</b></td><td>The heading displayed when there are no reviews to show.</td></tr>
+<tr><td><b>Empty state subtitle</b></td><td>The supporting message below the empty-state heading.</td></tr>
+<tr><td><b>Write a review button label</b></td><td>The call-to-action customers use to write a review.</td></tr>
+</tbody></table>
+<figure class="article-screenshot"><img src="assets/review-wedger2.png" alt="Review Widget customizer showing border and corner radius settings, widget width, and text label fields" loading="lazy"><figcaption>Screenshot 2. Layout styling and editable widget text labels.</figcaption></figure>
+<p><b>Tip:</b> When editing empty-state copy, invite customers to leave the first review without promising a reward unless a review reward is actually configured.</p>
+
+<h2 id="widget-header-options">Widget header options<a href="#widget-header-options" class="anchor" aria-label="Link to Widget header options">#</a></h2>
+<p>Use the checkboxes in the Widget header section to show or hide these elements:</p>
+<ul>
+<li><b>Show rating breakdown bars:</b> Displays the distribution of reviews across the star ratings (such as 5-star, 4-star and 3-star).</li>
+<li><b>Show photo gallery strip:</b> Displays customer-submitted review photos in a gallery strip when photo content is available.</li>
+<li><b>Show Share Feedback button:</b> Displays the feedback/review action in the widget header.</li>
+<li><b>Show Ask Question button:</b> Displays the product-question action in the widget header.</li>
+</ul>
+
+<h2 id="reviews-section-options">Reviews section options<a href="#reviews-section-options" class="anchor" aria-label="Link to Reviews section options">#</a></h2>
+<ul>
+<li><b>Show search and sort bar:</b> Lets shoppers search review content and change the review order.</li>
+<li><b>Show rating filter pills:</b> Adds star-rating filters so shoppers can narrow reviews by rating.</li>
+<li><b>Show verified buyer badge:</b> Displays the verified-buyer indicator on eligible reviews.</li>
+<li><b>Show helpful votes (like / dislike):</b> Lets shoppers mark whether a review was helpful.</li>
+<li><b>Show store replies:</b> Displays replies posted by the store beneath reviews.</li>
+<li><b>Only show reviews with images:</b> Limits the visible review list to reviews that include images.</li>
+<li><b>Default sort order:</b> Sets the initial order of reviews (for example, Most Recent).</li>
+<li><b>Reviews shown per page:</b> Controls how many reviews are initially displayed or loaded in each batch, according to the selected option.</li>
+<li><b>Total reviews limit:</b> Sets the maximum number of reviews the widget can load when a limit is configured. The setting shown in the customizer explains the initial batch and additional reviews loaded by the Load more action.</li>
+</ul>
+
+<figure class="article-screenshot"><img src="assets/review-wedger3.png" alt="Review Widget customizer showing widget header toggles and review section display, sorting and limit options" loading="lazy"><figcaption>Screenshot 3. Widget header and review list display options.</figcaption></figure>
+<h2 id="review-reward-coupon">Review reward coupon<a href="#review-reward-coupon" class="anchor" aria-label="Link to Review reward coupon">#</a></h2>
+<p>The reward section can show a discount offer after a customer submits a review. It is optional and depends on a discount code being available in Shopify.</p>
+<ol>
+<li>Enable <b>Show coupon reward after review</b> to turn on the reward display.</li>
+<li>Choose an available discount from <b>Discount code</b>. If no active discount is listed, create one in Shopify's Discounts area, then return to the customizer and reload the page.</li>
+<li>Edit <b>Popup coupon heading</b> and <b>Popup coupon subtext</b> to explain the offer to the customer.</li>
+<li>Save and test the review submission flow to confirm the reward message and selected discount are correct.</li>
+</ol>
+<p><b>Important:</b> Check the discount's conditions, eligibility and expiry in Shopify before promoting it. Enabling the display does not create a discount automatically.</p>
+
+<figure class="article-screenshot"><img src="assets/review-wedger4.png" alt="Review Widget customizer showing review reward coupon settings and advanced options" loading="lazy"><figcaption>Screenshot 4. Coupon reward configuration and advanced settings.</figcaption></figure>
+<h2 id="advanced-options">Advanced options<a href="#advanced-options" class="anchor" aria-label="Link to Advanced options">#</a></h2>
+<ul>
+<li><b>Show reviewer initials avatar:</b> Shows an initials-based avatar beside the reviewer's name. Turn it off if you prefer not to show this visual element.</li>
+<li><b>Enable 3-criteria rating form:</b> Enables separate sub-ratings for <b>Quality</b>, <b>Delivery</b> and <b>Value</b>, in addition to the standard star rating and review. Leave it off if you want the regular review form.</li>
+<li><b>Reset to defaults:</b> Restores the customizer's default settings. Review the result before saving so you do not lose the appearance and wording you configured.</li>
+</ul>
+
+<h2 id="add-to-storefront">Add the widget to your storefront<a href="#add-to-storefront" class="anchor" aria-label="Link to Add the widget to your storefront">#</a></h2>
+<ol>
+<li>In the Review Widget customizer, select <b>Add to theme</b> in the Install panel.</li>
+<li>In Shopify's theme editor, choose the theme you want to edit and open the product template.</li>
+<li>Find the app block named <b>Review Widget</b> in the available app blocks, then add it to a suitable section on the product page. Position it where customers can easily find product feedback, commonly below the product information.</li>
+<li>Save the theme. If the app embed is requested for the widget scripts, enable <b>iLMIFY App Embed</b> under App embeds and save again.</li>
+</ol>
+
+<h2 id="save-and-test">Save and test<a href="#save-and-test" class="anchor" aria-label="Link to Save and test">#</a></h2>
+<p>After saving, open a live product page and check the widget on desktop and mobile. Test a product with published reviews, a product with customer photos, and a product with no reviews. Confirm that the rating filters, search/sort controls, buttons, store replies and review form behave as expected. If you enabled a coupon reward, submit a test review using your store's supported test process and confirm the correct offer is displayed.</p>
+<aside class="callout"><b>Before going live</b><p>Check the published theme, verify that the widget appears only where intended, and make sure all custom labels and discount details are accurate.</p></aside>
+</article><nav class="pager" aria-label="Previous and next pages"><a class="pager-card previous" href="widgets-overview.html"><small>← Previous</small><b>Widgets overview</b></a><a class="pager-card next" href="star-rating.html"><small>Next →</small><b>Star Rating</b></a></nav><footer class="article-footer"><span>iLMIFY Reviews Help Center</span><a href="contact-support.html">Contact support</a><button class="print-btn" id="printButton">Print this guide</button></footer></div></main><aside class="toc" aria-label="On this page"><div class="toc-inner"><span>On this page</span><a href="#open-review-widget">Open the customizer</a><a href="#customizer-preview">Preview controls</a><a href="#color-and-styling">Color and styling</a><a href="#text-labels">Text and button labels</a><a href="#widget-header-options">Widget header options</a><a href="#reviews-section-options">Reviews section options</a><a href="#review-reward-coupon">Review reward coupon</a><a href="#advanced-options">Advanced options</a><a href="#add-to-storefront">Add to storefront</a><a href="#save-and-test">Save and test</a></div></aside></div>
+<div class="search-modal" id="searchModal" hidden><button class="modal-backdrop" aria-label="Close search"></button><section class="search-panel" role="dialog" aria-modal="true" aria-label="Search documentation"><div class="search-input-row"><span class="search-symbol" aria-hidden="true"></span><input id="searchInput" placeholder="Search pages or topics..." type="search" autocomplete="off" aria-label="Search documentation"><button class="icon-btn" id="closeSearch" aria-label="Close search">×</button></div><div class="search-summary" id="searchSummary" aria-live="polite">Search all documentation</div><div id="searchResults" class="search-results"></div><div class="search-footer"><span>↑ ↓ Navigate · Enter to open</span><span>Esc to close</span></div></section></div>
+<script src="assets/search-index.js"></script><script src="assets/app.js" defer></script></body></html>
